@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200M200 0V750M400 0V750M600 0V750M800 0V750M1000 0V750"/>
+  </g>
+  <circle cx="600" cy="340" r="76" fill="#B91C1C" fill-opacity="0.25" stroke="#FCA5A5" stroke-width="2"/>
+  <path d="M555 340L600 315L645 340L600 365L555 340Z" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M570 350V372C570 378 584 385 600 385C616 385 630 378 630 372V350" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="460" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="24" font-weight="700" letter-spacing="2">SMK NEGERI UNGGULAN</text>
+  <text x="600" y="492" text-anchor="middle" fill="#CBD5E1" font-family="sans-serif" font-size="16">Dokumentasi &amp; Media Sekolah</text>
+</svg>

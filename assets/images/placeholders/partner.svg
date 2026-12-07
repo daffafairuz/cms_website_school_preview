@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <rect width="400" height="200" rx="16" fill="#F8FAFC"/>
+  <rect x="164" y="42" width="72" height="72" rx="16" fill="#FEF2F2" stroke="#FECACA" stroke-width="2"/>
+  <path d="M182 96V64H204V96M204 74H218V96M176 96H224" stroke="#B91C1C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="148" text-anchor="middle" fill="#334155" font-family="sans-serif" font-size="14" font-weight="700">MITRA INDUSTRI DUDI</text>
+</svg>
